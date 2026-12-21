@@ -1,0 +1,38 @@
+Item,Component,File,Quantity,Material (as assigned in CAD),CAD mass each (g),Origin,Notes
+1,Quanser QUARC EE Board,Quanser QUARC EE Board.ipt,1,Generic,40.99,End-effector platform (supplied model),Platform electronics board
+2,End Effector Platform Base,End Effector Platform Base.ipt,1,PET Plastic,83.72,End-effector platform (supplied model),Transparent housing; derived part
+3,XC-430 servo model,XC-430_idle v3.iam,1,(assembly),,End-effector platform (supplied model),"Dummy servo sub-assembly (20 part instances, see rows 3.x)"
+3.1,DC11_B01_CASE_M_DUMMY,DC11_B01_CASE_M_DUMMY.ipt,1,Generic,27.46,End-effector platform (supplied model),
+3.2,DC11_B01_CASE_F_DUMMY,DC11_B01_CASE_F_DUMMY.ipt,1,Generic,7.09,End-effector platform (supplied model),
+3.3,DC11_B01_CASE_B_DUMMY2,DC11_B01_CASE_B_DUMMY2.ipt,1,Generic,5.72,End-effector platform (supplied model),
+3.4,DX124_SCREW-COVER,DX124_SCREW-COVER.ipt,1,Generic,0.07,End-effector platform (supplied model),
+3.5,DC11_A01_WIN_LED,DC11_A01_WIN_LED.ipt,1,Generic,0.12,End-effector platform (supplied model),
+3.6,DC14_A01_INSERT_1,DC14_A01_INSERT_1.ipt,1,Generic,0.02,End-effector platform (supplied model),
+3.7,M_DC11_A01_HORN,M_DC11_A01_HORN.ipt,1,Generic,1.03,End-effector platform (supplied model),
+3.8,FHS_M2_5X06_NYLOK,FHS_M2_5X06_NYLOK.ipt,1,Generic,0.04,End-effector platform (supplied model),
+3.9,DC11_A01_HORN_INSERT_1,DC11_A01_HORN_INSERT_1.ipt,4,Generic,0.01,End-effector platform (supplied model),
+3.10,B3B-EH,B3B-EH.ipt,2,Generic,0.11,End-effector platform (supplied model),
+3.11,EHR-3,EHR-3.ipt,2,Generic,0.18,End-effector platform (supplied model),
+3.12,PHS_M2_5X12_K,PHS_M2_5X12_K.ipt,4,Generic,0.08,End-effector platform (supplied model),
+4,End Effector Platform (mounting plate),End Effector Platform.ipt,1,PET Plastic,30.46,End-effector platform (supplied model),Perforated plate; gripper frame bolts to this part
+5,N20 micro metal gear motor,N20 Mini Micro Metall Gear Motor DC 3-6-12V v1 v1.ipt,1,Generic,2.84,Purchased component model,Gripper drive motor
+6,Gripper Motor Cover,Gripper Motor Cover.ipt,1,PET Plastic,3.72,End-effector platform (supplied model),Derived part
+7,Motor gear,Motor gear.ipt,1,ABS Plastic,0.28,Gripper design,Description in file: 10T m0.8 with D-bore
+8,M3 x 16 pan head screw,Steel M3x16 Pan Head Screw.ipt,4,Steel,1.12,Purchased hardware model,Mounting fastener
+9,M3 hex nut,Steel M3 Hex Nut.ipt,4,Steel,0.38,Purchased hardware model,Mounting fastener
+10,Frame,Frame.ipt,1,ABS Plastic,20.64,Gripper design,"Frame base, end walls and inner ribs"
+11,Guide rod,Guide rod.ipt,2,ABS Plastic,3.77,Gripper design,Square guide rod for jaw carriages
+12,Compound gear,Compound gear.iam,1,(assembly),,Gripper design,Gear 48 + Gear 10 on one axis (rows 12.x)
+12.1,Spur Gear1,Gear 48.ipt,1,ABS Plastic,6.21,Gripper design,
+12.2,Spur Gear1,Gear 10.ipt,1,ABS Plastic,0.54,Gripper design,
+13,Bridge assembly,Bridge assembly.iam,1,(assembly),,Gripper design,Bridge + gear sleeve (rows 13.x)
+13.1,Bridge,Bridge.ipt,1,ABS Plastic,3.06,Gripper design,
+13.2,Gear sleeve,Gear sleeve.ipt,1,ABS Plastic,0.07,Gripper design,
+14,Band knob,Band knob.ipt,4,ABS Plastic,0.14,Gripper design,"Rubber band knob; 2 on frame, 1 per jaw"
+15,Jaw right,Jaw right.ipt,1,ABS Plastic,10.93,Gripper design,"Jaw carriage, arm and hand with grip surface"
+16,Jaw left,Jaw left.ipt,1,ABS Plastic,10.93,Gripper design,"Jaw carriage, arm and hand with grip surface"
+17,Rack right,Rack right.ipt,1,ABS Plastic,1.34,Gripper design,Rack with glue tenon (fixed to Jaw right)
+18,Rack left,Rack left.ipt,1,ABS Plastic,1.41,Gripper design,Rack with glue tenon (fixed to Jaw left)
+19,Gear pin,Gear pin.ipt,1,ABS Plastic,0.43,Gripper design,Not visible in exploded view (behind frame)
+20,Gear spacer,Gear spacer.ipt,1,ABS Plastic,0.05,Gripper design,Not visible in exploded view (behind gear)
+21,End Effector Platform Compartment Lid,End Effector Platform Compartment Lid.ipt,1,PET Plastic,15.38,End-effector platform (supplied model),"Not called out (transparent, inside housing)"

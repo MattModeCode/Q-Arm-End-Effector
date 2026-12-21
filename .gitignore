@@ -8,3 +8,10 @@ _V/
 *.tmp
 *.bak
 ~$*
+
+# Keep unreviewed Inventor source files out of the public export.
+*.[iI][pP][tT]
+*.[iI][aA][mM]
+*.[iI][pP][jJ]
+*.[iI][pP][nN]
+*.[iI][dD][wW]
